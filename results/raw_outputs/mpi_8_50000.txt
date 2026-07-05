@@ -1,0 +1,8 @@
+=========================================
+Traffic Simulation (MPI Headless)
+Steps: 50000
+Elapsed Time: 1.014745 s
+Active vehicles: 24
+Completed vehicles: 923
+Average wait: 12.158957 s
+=========================================

@@ -1,0 +1,8 @@
+=========================================
+Traffic Simulation (Sequential Headless)
+Steps: 250000
+Elapsed Time: 7.891876 s
+Active vehicles: 21
+Completed vehicles: 2838
+Average wait: 28.273737 s
+=========================================

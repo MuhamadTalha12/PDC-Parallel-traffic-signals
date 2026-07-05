@@ -1,0 +1,8 @@
+=========================================
+Traffic Simulation (Pthread Headless)
+Steps: 1000000, Threads: 1
+Elapsed Time: 71.152687 s
+Active vehicles: 20
+Completed vehicles: 18631
+Average wait: 12.294465 s
+=========================================

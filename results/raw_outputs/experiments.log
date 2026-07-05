@@ -1,0 +1,25 @@
+--- Run: Sequential, Cores: 1, Size: 10000 ---
+Sequential simulation completed. Steps: 10000, Time: 0.032038 seconds
+
+--- Run: Pthreads, Cores: 1, Size: 10000 ---
+Pthreads simulation completed. Steps: 10000, Time: 4.597720 seconds
+
+--- Run: Pthreads, Cores: 2, Size: 10000 ---
+Pthreads simulation completed. Steps: 10000, Time: 3.937916 seconds
+
+--- Run: Pthreads, Cores: 4, Size: 10000 ---
+Pthreads simulation completed. Steps: 10000, Time: 5.236280 seconds
+
+--- Run: Pthreads, Cores: 8, Size: 10000 ---
+Pthreads simulation completed. Steps: 10000, Time: 8.498593 seconds
+
+--- Run: OpenMP, Cores: 1, Size: 10000 ---
+OpenMP simulation completed. Steps: 10000, Time: 0.072930 seconds
+
+--- Run: OpenMP, Cores: 2, Size: 10000 ---
+OpenMP simulation completed. Steps: 10000, Time: 1.257403 seconds
+
+--- Run: OpenMP, Cores: 4, Size: 10000 ---
+OpenMP simulation completed. Steps: 10000, Time: 3.305466 seconds
+
+--- Run: OpenMP, Cores: 8, Size: 10000 ---

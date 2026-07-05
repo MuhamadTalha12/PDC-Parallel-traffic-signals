@@ -1,0 +1,8 @@
+=========================================
+Traffic Simulation (OpenMP Headless)
+Steps: 1000000
+Elapsed Time: 45.196557 s
+Active vehicles: 20
+Completed vehicles: 18631
+Average wait: 12.294465 s
+=========================================
